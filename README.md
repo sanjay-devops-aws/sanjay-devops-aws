@@ -2,7 +2,7 @@
 
 🛢️ I'm a DevOps and Cloud Engineer from India, passionate about automating, deployment, and infrastructure management. As a DevOps engineer, I thrive at the intersection of development and operations, working tirelessly to enhance the efficiency, scalability, and reliability of software systems.</br>
 
-🔧 I have skills of tools and technologies, including Docker, Kubernetes, Jenkins, Terraform, Ansible, AWS, Azure, Monitoring and a host of scripting/programming languages. I believe in continuous integration, continuous delivery, and the power of infrastructure as code to streamline the software development lifecycle.</br>
+🔧 I have skills of tools and technologies, including Docker, Kubernetes, Jenkins, Terraform, Ansible, AWS, Azure, Claude, Devin-AI, MCP, AKS, GitHub Action workflow, GitOps, ArgoCd, PostgreSQL, Azure key vault, GitHub/ghe, I3-access sso authentication, Jira, confluence pageMonitoring and a host of scripting/programming languages. I believe in continuous integration, continuous delivery, and the power of infrastructure as code to streamline the software development lifecycle.</br>
 
 
 📚 Beyond code and infrastructure, I'm a fervent learner, always exploring the latest DevOps trends, best practices, and emerging technologies. I'm excited to share my knowledge and contribute to the open-source community.</br>
@@ -13,16 +13,18 @@
 ## ⚡ Updates
 
 - 🔭 I’m currently working on GitOps, Agro CD and Azure DevOps<br/>
-- 🌱 Recently completed all AWS and Azure certifications: Preparing for Kubernetes Certification<br/>
+- 🌱 Recently completed all AI, AWS and Azure certifications: Preparing for Kubernetes Certification<br/>
 
 
 ## ⚡ Domains
 - DevOps
 - AWS
 - Azure
+- GCP
 - Cloud Technology
 - SRE
 - Gen AI
+- AI
 
 
 ## ⚡ Tech Skills
